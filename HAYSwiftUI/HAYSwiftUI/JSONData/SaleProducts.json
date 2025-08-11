@@ -1,0 +1,18 @@
+
+{
+  "count": 1,
+  "products": [
+    {
+      "id": 701,
+      "product_name": "bean pot",
+      "description": "Part of a design collaboration between HAY and artist Laila Gohar that celebrates the joy of meeting family and friends over a good meal...",
+      "price": 219,
+      "image": "bean-pot",
+      "image_collection": ["sp-bean-pot", "sp-bean-pot2"],
+      "material": "stoneware",
+      "size": "H17 x W19 x L19",
+      "colour": "blue"
+    }
+  ]
+}
+
